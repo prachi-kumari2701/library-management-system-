@@ -1,0 +1,4 @@
+# Library Management System
+# This project uses only Python standard-library modules:
+# json, os, datetime, and timedelta.
+# No third-party packages are required.
